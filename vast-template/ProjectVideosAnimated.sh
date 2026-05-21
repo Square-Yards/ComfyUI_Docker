@@ -103,7 +103,7 @@ function provisioning_start_comfy_5000() {
     cat <<EOF > /etc/supervisor/conf.d/comfyui-5000.conf
 [program:comfyui-5000]
 directory=${COMFYUI_DIR}
-command=/venv/main/bin/python main.py --listen --normalvram --port 5000 --use-sage-attention
+command=/venv/main/bin/python main.py --listen --port 5000 --use-sage-attention
 autostart=true
 autorestart=true
 stdout_logfile=/var/log/comfyui-5000.log
@@ -116,7 +116,7 @@ function provisioning_start_comfy_5001() {
     cat <<EOF > /etc/supervisor/conf.d/comfyui-5001.conf
 [program:comfyui-5001]
 directory=${COMFYUI_DIR}
-command=/venv/main/bin/python main.py --listen --normalvram --port 5001 --use-sage-attention
+command=/venv/main/bin/python main.py --listen --port 5001 --use-sage-attention
 autostart=true
 autorestart=true
 stdout_logfile=/var/log/comfyui-5001.log
